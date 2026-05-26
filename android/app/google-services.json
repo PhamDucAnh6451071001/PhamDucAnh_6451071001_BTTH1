@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "447970084378",
+    "project_id": "btth-a9e04",
+    "storage_bucket": "btth-a9e04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447970084378:android:527a7b7e53e18f8899f3a3",
+        "android_client_info": {
+          "package_name": "com.example.btth1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJZMg_-pMEXYmXUq_QGXy3qV51me_uNIQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
